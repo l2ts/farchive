@@ -1,5 +1,5 @@
 {
-    "name": "@ritsuwastaken/farchive",
+    "name": "@l2ts/farchive",
     "version": "1.0.4",
     "description": "reader and writer for unreal engine 1, 2 and 3 binary data",
     "type": "module",
@@ -34,7 +34,7 @@
     "license": "Unlicense",
     "repository": {
         "type": "git",
-        "url": "git+https://github.com/ritsuwastaken/farchive.git"
+        "url": "git+https://github.com/l2ts/farchive.git"
     },
     "engines": {
         "node": ">=22"

@@ -1,15 +1,15 @@
-# @ritsuwastaken/farchive
+# @l2ts/farchive
 
 reader and writer for unreal engine 1, 2 and 3 binary data
 
 ## Usage
 
 ```bash
-npm install @ritsuwastaken/farchive
+npm install @l2ts/farchive
 ```
 
 ```ts
-import { Reader, Writer } from "@ritsuwastaken/farchive";
+import { Reader, Writer } from "@l2ts/farchive";
 
 const reader = new Reader(bytes, { version: 123 });
 const count = reader.index();
